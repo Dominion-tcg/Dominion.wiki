@@ -22,3 +22,5 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Charlie Angus | 3 PC + 1 NDP | NDP| MP | Cabinet | 2 | 3 | Ontario |
 | Meagan Leslie | 3 PC + 1 NDP | NDP | MP | Cabinet | 2 | 3 | Maritimes |
 | Paul Dewar | 2 PC + 2 NDP | NDP | MP | Cabinet | 2 | 3 | Ontario |
+| Alexandre Boulerice | 3 PC + 2 NDP | NDP | MP | Cabinet | 2 | 2 | Québec |
+| Ruth Ellen Brosseau | 1 NDP | NDP | MP | MP | 1 | 1 | Québec |
