@@ -2,7 +2,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 
 
 | Card Name | Cost | Party | Type | Rarity | Cha | Tac | Region |
-| --------- | ---- | ----- | ---- | ------ | --- | --- | ------ |
+| --------- | :--: | :---: | :--: | :----: | :-: | :-: | :----: |
 | Stephen Harper | 6 Political Capital + 3 Con | Cons | MP | Leader | 2 | */4 | Prairies
 | Rona Ambrose | 5 Political Capital + 1 Con | Cons | MP | Leader | 3 | 3 | Prairies
 | Peter Mckay | 4 Political Capital + 3 Con | Cons | MP | Leader | 3 | 3 | Maritimes
@@ -18,3 +18,6 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Jack Layton | 5 Political Capital + 3 NDP | NDP | MP | Leader | 4 | 2 | Ontario |
 | Tom Mulcair | 6 Political Capital + 2 NDP | NDP | MP | Leader | 2 | 4 | Québec |
 | Ed Broadbent | 5 Political Capital + 1 NDP | NDP | MP | Leader | 2 | 2 | Ontario |
+| Olivia Chow | 2 Political Capital + 1 NDP | NDP | MP | Cabinet | 2 | 2 | Ontario |
+| Charlie Angus | 3 Political Capital + 1 NDP | NDP| MP | Cabinet | 2 | 3 | Ontario |
+| Meagan Leslie | 3 Political Capital + 1 NDP | NDP | MP | Cabinet | 2 | 3 | Maritimes |
