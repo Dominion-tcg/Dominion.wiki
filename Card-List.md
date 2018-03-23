@@ -24,3 +24,8 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Paul Dewar | 2 PC + 2 NDP | NDP | MP | Cabinet | 2 | 3 | Ontario |
 | Alexandre Boulerice | 3 PC + 2 NDP | NDP | MP | Cabinet | 2 | 2 | Québec |
 | Ruth Ellen Brosseau | 1 NDP | NDP | MP | MP | 1 | 1 | Québec |
+| Robert Aubin | 1 NDP | NDP | MP | MP | 1 | 1 | Québec |
+| Dick Proctor | 1 PC + 1 NDP | NDP | MP | MP | 1 | 1 | Prairies |
+| Pierre-Luc DUsseault | 2 NDP | NDP | MP | MP | 1 | 2 | Québec |
+| Jean Chrétien | 6 PC + 4 Lib | Grits | MP | Leader | 4 | 4 | Québec |
+| Jean Chrétien | 6 PC + 4 Lib | Grits | MP | Leader | 4 | 4 | Québec |
