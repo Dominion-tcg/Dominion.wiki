@@ -190,4 +190,8 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | An Act Amending an Act | 4 | Ntrl | Bill | - | - | - | - |
 | Budget Act | 4 | Nrtl | Bill | - | - | - | - |
 | Omnibus Bill  | 5 | Nrtl | Bill | - | - | - | - |
-| Anti-Terroris | 4 | Nrtl | Bill | - | - | - | - |
+| Anti-Terrorism Act | 3 | Nrtl | Bill | - | - | - | - |
+| Clarity Act | 4 | Nrtl | Bill | - | - | - | - |
+| Official Languages Act | 4 | Nrtl | Bill | - | - | - | - |
+| Constitution Act of 1982 | 5 | Nrtl | Bill | - | - | - | - |
+| Anti-Terrorism Act | 3 | Nrtl | Bill | - | - | - | - |
