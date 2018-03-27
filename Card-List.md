@@ -194,4 +194,10 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Clarity Act | 4 | Nrtl | Bill | - | - | - | - |
 | Official Languages Act | 4 | Nrtl | Bill | - | - | - | - |
 | Constitution Act of 1982 | 5 | Nrtl | Bill | - | - | - | - |
-| Anti-Terrorism Act | 3 | Nrtl | Bill | - | - | - | - |
+| Meech Lake Accord | 5 | Nrtl | Bill | - | - | - | - |
+| Canadian Bill of Rights | 4 | Nrtl | Bill | - | - | - | - |
+| War Measures Act | 3 | Nrtl | Bill | - | - | - | - |
+| Canada Elections Act | 5 | Nrtl | Bill | - | - | - | - |
+| The Charlettown Accord | 5 | Nrtl | Bill | - | - | - | - |
+| An Act Respecting the Development of a Strategy | 5 | Nrtl | Bill | - | - | - | - |
+| Canada Health Act | 5 | Nrtl | Bill | - | - | - | - |
