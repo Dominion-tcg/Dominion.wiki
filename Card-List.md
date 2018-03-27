@@ -35,3 +35,20 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Navdeep Bains | 2 PC + 2 Lib | Grits | MP | Cabinet | 1 | 2 | Ontario |
 | Carolyun Bennett | 3 PC + 2 Lib | Grits | MP | Cabinet | 2 | 2 | Ontario |
 | Sheila Copps | 2 PC + 1 Lib | Grits | MP | Cabinet | 2 | 1 | Ontario |
+| Seamus O'Regan | 2 PC + 1 Lib | Grits | MP | MP | 2 | 1 | NFLD |
+| Jati Sidhu | 2 Lib | Grits | MP | MP | 1 | 1 | BC |
+| Larry Bagnell | 1 PC + 2 Lib | Grits | MP | MP | 1 | 2 | Territories |
+| Serge Cormier | 1 PC + 3 Lib | Grits | MP | MP | 2 | 1 | Maritimes |
+| Brian Mulroney | 6 PC + 2 PC | PC | MP | Leader | 2 | 4 | Québec |
+| Joe Clark | 5 PC + 3 PC | PC | MP | Leader | 3 | 3 | Prairies |
+| Peter McKay| 4 PC + 2 PC | PC | MP | Leader | 3 | 1 | Maritimes |
+| John Crosby | 3 PC + 2 PC | PC | MP | Cabinet | 2 | 2 | NFLD |
+| Flora MacDonald | 3 PC + 1 PC | PC | MP | Cabinet | 2 | 1 | Ontario |
+| Bernard Valcourt | 3 PC | PC | MP | Cabinet | 1 | 3 | Maritimes |
+| Gilles Loiselle | 2 PC + 2 PC | PC | MP | Cabinet | 1 | 3 | Quebec |
+| Michael Wilson | 2 PC + 4 PC | PC | MP | Cabinet | 2 | 3 | Ontario |
+| Suzanne Duplessis | 2 PC + 1 PC | PC | MP | MP | 2 | 1 | Quebec |
+| Patrick Crofton | 1 PC + 1 PC | PC | MP | MP | 1 | 1 | BC |
+| Donald Ravis | 2 PC + 1 PC | PC | MP | MP | 2 | 1 | Prairies |
+| Howard Crosby | 3 PC + 1 PC | PC | MP | MP | 2 | 2 | Maritimes |
+| Preston Manning | 3 PC + 4 Ref | PC | MP | Leader | 3 | 3 | Prairies |
