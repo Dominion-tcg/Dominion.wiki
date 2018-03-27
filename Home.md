@@ -3,5 +3,5 @@ Welcome to the Dominion wiki!
 ### Rule Book (insert links pls)
 ### Party Overviews
 ### Pre-made Decks
-### Card List
+### [Master Card List](https://github.com/Dominion-tcg/Dominion/wiki/Card-List)
 
