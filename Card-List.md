@@ -28,4 +28,10 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Dick Proctor | 1 PC + 1 NDP | NDP | MP | MP | 1 | 1 | Prairies |
 | Pierre-Luc DUsseault | 2 NDP | NDP | MP | MP | 1 | 2 | Québec |
 | Jean Chrétien | 6 PC + 4 Lib | Grits | MP | Leader | 4 | 4 | Québec |
-| Jean Chrétien | 6 PC + 4 Lib | Grits | MP | Leader | 4 | 4 | Québec |
+| Paul Martin | 4 PC + 3 Lib | Grits | MP | Leader | 2 | 4 | Québec |
+| Justin Trudeau | 4 PC + 3 Lib | Grits | MP | Leader | 3 | 1 | Québec |
+| Scott Brison | 5 PC | Grits | MP | Cabinet | 2 | 2 | Maritimes |
+| Lloyd Axworthy | 3 PC + 2 Lib | Grits | MP | Cabinet | 2 | 3 | Prairies |
+| Navdeep Bains | 2 PC + 2 Lib | Grits | MP | Cabinet | 1 | 2 | Ontario |
+| Carolyun Bennett | 3 PC + 2 Lib | Grits | MP | Cabinet | 2 | 2 | Ontario |
+| Sheila Copps | 2 PC + 1 Lib | Grits | MP | Cabinet | 2 | 1 | Ontario |
