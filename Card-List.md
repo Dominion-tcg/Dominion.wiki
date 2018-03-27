@@ -45,10 +45,26 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | John Crosby | 3 PC + 2 PC | PC | MP | Cabinet | 2 | 2 | NFLD |
 | Flora MacDonald | 3 PC + 1 PC | PC | MP | Cabinet | 2 | 1 | Ontario |
 | Bernard Valcourt | 3 PC | PC | MP | Cabinet | 1 | 3 | Maritimes |
-| Gilles Loiselle | 2 PC + 2 PC | PC | MP | Cabinet | 1 | 3 | Quebec |
+| Gilles Loiselle | 2 PC + 2 PC | PC | MP | Cabinet | 1 | 3 | Québec |
 | Michael Wilson | 2 PC + 4 PC | PC | MP | Cabinet | 2 | 3 | Ontario |
-| Suzanne Duplessis | 2 PC + 1 PC | PC | MP | MP | 2 | 1 | Quebec |
+| Suzanne Duplessis | 2 PC + 1 PC | PC | MP | MP | 2 | 1 | Québec |
 | Patrick Crofton | 1 PC + 1 PC | PC | MP | MP | 1 | 1 | BC |
 | Donald Ravis | 2 PC + 1 PC | PC | MP | MP | 2 | 1 | Prairies |
 | Howard Crosby | 3 PC + 1 PC | PC | MP | MP | 2 | 2 | Maritimes |
-| Preston Manning | 3 PC + 4 Ref | PC | MP | Leader | 3 | 3 | Prairies |
+| Preston Manning | 3 PC + 4 Ref | CRCA | MP | Leader | 3 | 3 | Prairies |
+| Steve Harper | 5 PC + 3 Ref | CRCA | MP | Leader | 2 | 4 | Prairies |
+| Stockwell Day | 3 PC + 4 Ref | CRCA | MP | Leader | 3 | 2 | BC |
+| Tom Flanagan | 3 PC + 2 Ref | CRCA | MP | Cabinet | 2 | 2 | Prairies |
+| Chuck Strahl | 3 PC + 1 Ref | CRCA | MP | Cabinet | 1 | 4 | Prairies |
+| Jan Brown | 5 PC | CRCA | MP | Cabinet | 3 | 1 | Prairies |
+| David Chatters | 3 PC + 1 Ref | CRCA | MP | Cabinet | 2 | 1 | Prairies |
+| Jack Frazer | 3 PC + 2 Ref | CRCA | MP | Cabinet | 3 | 2 | BC |
+| Mike Scott | 1 Ref | CRCA | MP | MP | 1 | 2 | Prairies |
+| Rahim Jaffer | 3 Ref | CRCA | MP | MP | 1 | 2 | Prairies |
+| Ed Harper | 1 Ref | CRCA | MP | MP | 1 | 1 | Ontario |
+| Allan Kerpan | 1 PC + 2 Ref | CRCA | MP | MP | 2 | 1 | Prairies |
+| Lucien Bouchard | 5 PC + 3 Bloc | Bloc | MP | Chef | 3 | 3 | Québec |
+| Gilles Duceppe | 6 PC + 2 Bloc | Bloc | MP | Chef | 2 | 4 | Québec |
+| Daniel Paillé | 3 PC + 3 Bloc | Bloc | MP | Chef | 3 | 1 | Québec |
+| Claude Patry | 1 NDP | Bloc | MP | Cabinet | 1 | 2 | Québec |
+| Maria Mourrani | 2 PC + 2 Bloc | Bloc | MP | Cabinet | 1 | 2 | Québec |
