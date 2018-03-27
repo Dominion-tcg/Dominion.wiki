@@ -151,3 +151,36 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Cross-Examination! | 3 + 3 NDP | NDP | Tac | - | - | - | - |
 | Abolition of the Upper Chamber | 1 + 1 NDP | NDP | Tac | - | - | - | - |
 | A Government for Mice | 3 + 2 NDP | NDP | Tac | - | - | - | - |
+| Political Dynasty | 1 + 1 Lib | Grits | Tac | - | - | - | - |
+| True Grit | 1 Lib | Grits | Tac | - | - | - | - |
+| Heated Exchange | 1 Lib | Grits | Tac | - | - | - | - |
+| Non-Partisan Appointment | 1 + 1 Lib | Grits | Tac | - | - | - | - |
+| Patriation | 3 + 3 Lib | Grits | Tac | - | - | - | - |
+| Calculated Appointments | 2 + 2 PC | PC | Tac | - | - | - | - |
+| Red Tory Outreach | 3 PC | PC | Tac | - | - | - | - |
+| Regional Supremacy | 2 PC | PC | Tac | - | - | - | - |
+| Governing By Cabinet | 1 + 1 PC | PC | Tac | - | - | - | - |
+| Constitutional Project | 4 + 2 PC | PC | Tac | - | - | - | - |
+| Western Populism | 2 + 2 Ref | Reform | Tac | - | - | - | - |
+| Divide-and-Conquer | 1 + 2 Ref | Reform | Tac | - | - | - | - |
+| Western Assertion | 1 Ref | Reform | Tac | - | - | - | - |
+| Speaking for the West | 2 + 1 Ref | Reform | Tac | - | - | - | - |
+| Constitutional Arson | 3 Ref | Reform | Tac | - | - | - | - |
+| Unilinguisme parlementaire | 1 + 1 Bloc | Bloc | Tac | - | - | - | - |
+| De sa majesté que sur papier | 1 Bloc | Bloc | Tac | - | - | - | - |
+| Impasse parlementaire | 1 Bloc | Bloc | Tac | - | - | - | - |
+| Crise constitutionelle | 3 Bloc | Bloc | Tac | - | - | - | - |
+| Des gains pour le Québec | 3 + 3 Bloc | Bloc | Tac | - | - | - | - |
+| Course of Human Events | 2 Green | Greens | Tac | - | - | - | - |
+| The Cutting Edge of the Status Quo | 2 + 2 Green | Greens | Tac | - | - | - | - |
+| Fringe Politics | 2 Green | Greens | Tac | - | - | - | - |
+| Filibuster | 2 | Ntrl| Tac | - | - | - | - |
+| Non-Confidence | 3 | Ntrl| Tac | - | - | - | - |
+| NFLD Screech-in Ceremony | 2 | Ntrl| Tac | - | - | - | - |
+| Official Bilingualism | 1 | Ntrl| Tac | - | - | - | - |
+| Cabinet Shuffle | 3 | Ntrl| Tac | - | - | - | - |
+| Limiting The Debate | 3 | Ntrl| Tac | - | - | - | - |
+| Unparliamentary Language | 1 | Ntrl| Tac | - | - | - | - |
+| You Can't Say Falsehood in Parliament | 2 | Ntrl| Tac | - | - | - | - |
+| They Both Start With "I" | 2 | Ntrl| Tac | - | - | - | - |
+| Coalition | 3 | Ntrl| Tac | - | - | - | - |
