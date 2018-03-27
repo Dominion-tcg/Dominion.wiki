@@ -5,7 +5,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1. Please see th
 ### Rarity
 ### Region
 
-
+## Master Card List.
 | Card Name | Cost (PC + Party) | Party | Type | Rarity | Cha | Tac | Region |
 | :-------- | :--- | :---- | :--- | -----: | --: | --: | -----: |
 | Stephen Harper | 6 + 3 Con | Cons | MP | Leader | 2 | */4 | Prairies
