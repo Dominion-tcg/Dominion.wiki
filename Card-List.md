@@ -93,5 +93,61 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Justice Murray Sinclair | 3 PC | - | - | Apt | - | - | Prairies |
 | Justice Frank Iacobucci | 5 PC | - | - | Apt | - | - | BC |
 | Donald Oliver | 3 PC | - | - | Apt | - | - | Maritimes |
-| Attack Ad - Just Visiting | 1 + 1 Con | Cons | Campaign | - | - | - | - |
-| Attack Ad - Just Not Ready | 2 Con | Cons | Campaign | - | - | - | - |
+| Attack Ad - Just Visiting | 1 + 1 Con | Cons | Cam | - | - | - | - |
+| Attack Ad - Just Not Ready | 2 Con | Cons | Cam | - | - | - | - |
+| Attack Ad - Not a Leader | 3 Con | Cons | Cam | - | - | - | - |
+| Heritage Spending | 3 + 2 Con | Cons | Cam | - | - | - | - |
+| The Perpetual Campaign | 1 + 1 Con | Cons | Cam | - | - | - | - |
+| Counter Attack Ad - Transparently False | 1 + 2 NDP | NDP | Cam | - | - | - | - |
+| Attack Ad - Enough | 2 + 2 NDP | NDP | Cam | - | - | - | - |
+| Orange Wave | 3 + 3 NDP | NDP | Cam | - | - | - | - |
+| Abolish The Senate | 3 NDP | NDP | Cam | - | - | - | - |
+| Real Change | 3 + 2 NDP | NDP | Cam | - | - | - | - |
+| Attack Ad - Soldiers in the Streets | 1 Lib | Grits | Cam | - | - | - | - |
+| Counter Attack Ad - I don't Speak... | 1 + 1 Lib | Grits | Cam | - | - | - | - |
+| Attack Ad - Harder to Get Ahead | 3 Lib | Grits | Cam | - | - | - | - |
+| Natural Governing Party | 1 + 1 Lib | Grits | Cam | - | - | - | - |
+| 'Real Change' | 2 Lib | Grits | Cam | - | - | - | - |
+| Attack Ad - Greatest Hits | 1 PC | PC | Cam | - | - | - | - |
+| Attack Ad - Secret Agenda | 2 + 1 PC | PC | Cam | - | - | - | - |
+| Big Tent Politics | 2 PC | PC | Cam | - | - | - | - |
+| 'You had an option, sir' | 2 + 1 PC | PC | Cam | - | - | - | - |
+| Core Donors | 2 + 1 PC | PC | Cam | - | - | - | - |
+| Attack Ad - Accusations of Treason | 1 Ref | Reform | Cam | - | - | - | - |
+| Counter Attack Ad - Simply Not True | 3 Ref | Reform | Cam | - | - | - | - |
+| The New Canada | 2 + 1 Ref | Reform | Cam | - | - | - | - |
+| Triple-E Senate | 1 + 2 Ref | Reform | Cam | - | - | - | - |
+| The West Wants In | 3 + 2 Ref | Reform | Cam | - | - | - | - |
+| Accord tripartite - Bloc | 1 Bloc | Bloc | Cam | - | - | - | - |
+| Accord tripartite - PQ | 2 + 2 Bloc | Bloc | Cam | - | - | - | - |
+| Accord tripartite - Action Démocratique | 2 + 1 Bloc | Bloc | Cam | - | - | - | - |
+| Heureusement ici c'est le Bloc | 2 + 1 Bloc | Bloc | Cam | - | - | - | - |
+| La goute de trops | 3 + 2 Bloc | Bloc | Cam | - | - | - | - |
+| Living Platform | 1 Green | Green | Cam | - | - | - | - |
+| Land of Natural Beauty | 1 Green | Green | Cam | - | - | - | - |
+| Attack Politics | 1 Green | Green | Cam | - | - | - | - |
+| Heightened Turnout | 1 | Ntrl | Cam | - | - | - | - |
+| Viral Marketing | 1 | Ntrl | Cam | - | - | - | - |
+| Attack Ad - Time for Change | 2 | Ntrl | Cam | - | - | - | - |
+| Counter Attack Ad - Continuity... | 2 | Ntrl | Cam | - | - | - | - |
+| Televised Debate | 2 | Ntrl | Cam | - | - | - | - |
+| Systemic Voter Apathy | 2 | Ntrl | Cam | - | - | - | - |
+| Sponsorship Scandal | 2 | Ntrl | Cam | - | - | - | - |
+| Robocall Scandal | 3 | Ntrl | Cam | - | - | - | - |
+| Senate Scandal | 3 | Ntrl | Cam | - | - | - | - |
+| Canvassing | 3 | Ntrl | Cam | - | - | - | - |
+| Verbal Gaffe | 1 | Ntrl | Cam | - | - | - | - |
+| Shawinigate | 1 | Ntrl | Cam | - | - | - | - |
+| Cupgate | 3 | Ntrl | Cam | - | - | - | - |
+| Elbowgate | 1 | Ntrl | Cam | - | - | - | - |
+| Tunagate | 5 | Ntrl | Cam | - | - | - | - |
+| Prorogation | 1 + 1 Con | Con | Tac | - | - | - | - |
+| Whip the Vote | 3 Con | Con | Tac | - | - | - | - |
+| Defensive Detour | 1 + 2 Con | Con | Tac | - | - | - | - |
+| Mr. Fixit | 2 Con | Con | Tac | - | - | - | - |
+| Ride the Omnibus | 3 + 3 Con | Con | Tac | - | - | - | - |
+| Conscience of the Nation | 2 NDP | NDP | Tac | - | - | - | - |
+| Third Party Brokerage | 2 + 1 NDP | NDP | Tac | - | - | - | - |
+| Cross-Examination! | 3 + 3 NDP | NDP | Tac | - | - | - | - |
+| Abolition of the Upper Chamber | 1 + 1 NDP | NDP | Tac | - | - | - | - |
+| A Government for Mice | 3 + 2 NDP | NDP | Tac | - | - | - | - |
