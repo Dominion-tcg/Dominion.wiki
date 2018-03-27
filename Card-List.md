@@ -68,3 +68,9 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Daniel Paillé | 3 PC + 3 Bloc | Bloc | MP | Chef | 3 | 1 | Québec |
 | Claude Patry | 1 NDP | Bloc | MP | Cabinet | 1 | 2 | Québec |
 | Maria Mourrani | 2 PC + 2 Bloc | Bloc | MP | Cabinet | 1 | 2 | Québec |
+| Christian Ouellet | 2 PC + 3 Bloc | Bloc | MP | Cabinet | 1 | 3 | Québec |
+| Richard Nadeau | 1 Bloc | Bloc | MP | Député | 1 | 1 | Québec |
+| Richard Marceau | 2 PC + 2 Bloc | Bloc | MP | Cabinet | 2 | 2 | Québec |
+| Daniel Turp | 3 PC + 2 Bloc | Bloc | MP | Cabinet | 2 | 2 | Québec |
+| Luc Thérieault | 2 Bloc | Bloc | MP | Député | 1 | 2 | Québec |
+| Marilène Gill | 2 Bloc | Bloc | MP | Député | 1 | 2 | Québec |
