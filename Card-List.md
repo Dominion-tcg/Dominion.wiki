@@ -184,3 +184,8 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | You Can't Say Falsehood in Parliament | 2 | Ntrl| Tac | - | - | - | - |
 | They Both Start With "I" | 2 | Ntrl| Tac | - | - | - | - |
 | Coalition | 3 | Ntrl| Tac | - | - | - | - |
+| Coalition of the Left | 4 | Ntrl| Tac | - | - | - | - |
+| Coalition of the Right | 4 | Ntrl| Tac | - | - | - | - |
+| Failed Coalition | 4 | Ntrl| Tac | - | - | - | - |
+| An Act Amending an Act | 4 | Ntrl | Bill | - | - | - | - |
+| Budget Act | 4 | Nrtl | Bill | - | - | - | - |
