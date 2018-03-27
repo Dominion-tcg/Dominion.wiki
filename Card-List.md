@@ -208,3 +208,6 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Private Member's Bill - An Act to Amend the Criminal Code | 5 | Nrtl | Bill | - | - | - | - |
 | Private Member's Bill - An Act to Amend the Income Tax Act | 5 | Nrtl | Bill | - | - | - | - |
 | Private Member's Bill - An Act to Repeal Legislation | 5 | Nrtl | Bill | - | - | - | - |
+| Référendum québécois de 1995 - Québec Referendum, 1995 | 5 | Nrtl | Bill | - | - | - | - |
+| La lois sur la secession du Québec | 5 | Nrtl | Bill | - | - | - | - |
+| Loi abrogeant la loi de clarification | 5 | Nrtl | Bill | - | - | - | - |
