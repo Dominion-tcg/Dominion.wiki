@@ -1,4 +1,9 @@
-Bellow you will find a list of all the cards in Dominion: Phase 1
+Bellow you will find a list of all the cards in Dominion: Phase 1. Please see the followings links for party, type, and region specific cards.
+
+### Party
+### Card Types
+### Rarity
+### Region
 
 
 | Card Name | Cost (PC + Party) | Party | Type | Rarity | Cha | Tac | Region |
