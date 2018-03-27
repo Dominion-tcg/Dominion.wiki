@@ -15,6 +15,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Sylvie Boucher | 1 PC + 1 Con | Cons | MP | MP | 1 | 2 | Québec |
 | Blaine Calkins | 2 Con | Cons | MP | MP | 1 | 2 | Prairies |
 | Todd Doherty | 2 Con | Cons | MP | MP | 1 | 2 | BC |
+| Rob Anders | 3 Con | Cons | MP | MP | 1 | 1 | Prairies |
 | Jack Layton | 5 + 3 NDP | NDP | MP | Leader | 4 | 2 | Ontario |
 | Tom Mulcair | 6 + 2 NDP | NDP | MP | Leader | 2 | 4 | Québec |
 | Ed Broadbent | 5 + 1 NDP | NDP | MP | Leader | 2 | 2 | Ontario |
@@ -39,6 +40,8 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Jati Sidhu | 2 Lib | Grits | MP | MP | 1 | 1 | BC |
 | Larry Bagnell | 1 + 2 Lib | Grits | MP | MP | 1 | 2 | Territories |
 | Serge Cormier | 1 + 3 Lib | Grits | MP | MP | 2 | 1 | Maritimes |
+| Lawrence MacAuley | 2 + 2 Lib | Grits | MP | Cabinet | 1 | 3 | Maritimes |
+| Dominic Leblanc | 3 + 3 Lib | Grits | MP | Cabinet | 2 | 1 | Maritimes |
 | Brian Mulroney | 6 + 2 PC | PC | MP | Leader | 2 | 4 | Québec |
 | Joe Clark | 5 + 3 PC | PC | MP | Leader | 3 | 3 | Prairies |
 | Peter McKay| 4 + 2 PC | PC | MP | Leader | 3 | 1 | Maritimes |
@@ -51,6 +54,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Patrick Crofton | 1 + 1 PC | PC | MP | MP | 1 | 1 | BC |
 | Donald Ravis | 2 + 1 PC | PC | MP | MP | 2 | 1 | Prairies |
 | Howard Crosby | 3 + 1 PC | PC | MP | MP | 2 | 2 | Maritimes |
+| Elsie Wayne | 4 + 2 PC | PC | MP | Leader | 2 | 2 | Maritimes |
 | Preston Manning | 3 + 4 Ref | CRCA | MP | Leader | 3 | 3 | Prairies |
 | Steve Harper | 5 + 3 Ref | CRCA | MP | Leader | 2 | 4 | Prairies |
 | Stockwell Day | 3 + 4 Ref | CRCA | MP | Leader | 3 | 2 | BC |
@@ -93,6 +97,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Justice Murray Sinclair | 3 PC | - | - | Apt | - | - | Prairies |
 | Justice Frank Iacobucci | 5 PC | - | - | Apt | - | - | BC |
 | Donald Oliver | 3 PC | - | - | Apt | - | - | Maritimes |
+| Gerry St. Germaine | 3 Reform | - | - | Apt | - | - | BC |
 | Attack Ad - Just Visiting | 1 + 1 Con | Cons | Cam | - | - | - | - |
 | Attack Ad - Just Not Ready | 2 Con | Cons | Cam | - | - | - | - |
 | Attack Ad - Not a Leader | 3 Con | Cons | Cam | - | - | - | - |
@@ -141,6 +146,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Cupgate | 3 | Ntrl | Cam | - | - | - | - |
 | Elbowgate | 1 | Ntrl | Cam | - | - | - | - |
 | Tunagate | 5 | Ntrl | Cam | - | - | - | - |
+| Culture of Defeat | 1 | Ntrl | Cam | - | - | - | - |
 | Prorogation | 1 + 1 Con | Con | Tac | - | - | - | - |
 | Whip the Vote | 3 Con | Con | Tac | - | - | - | - |
 | Defensive Detour | 1 + 2 Con | Con | Tac | - | - | - | - |
