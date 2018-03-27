@@ -201,3 +201,10 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | The Charlettown Accord | 5 | Nrtl | Bill | - | - | - | - |
 | An Act Respecting the Development of a Strategy | 5 | Nrtl | Bill | - | - | - | - |
 | Canada Health Act | 5 | Nrtl | Bill | - | - | - | - |
+| Property Rights Act | 4 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill | 5 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill - Non-Smoker's Health Act | 5 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill - An Act Respecting National Fiddling Day | 5 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill - An Act to Amend the Criminal Code | 5 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill - An Act to Amend the Income Tax Act | 5 | Nrtl | Bill | - | - | - | - |
+| Private Member's Bill - An Act to Repeal Legislation | 5 | Nrtl | Bill | - | - | - | - |
