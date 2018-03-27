@@ -2,7 +2,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 
 
 | Card Name | Cost | Party | Type | Rarity | Cha | Tac | Region |
-| :-------- | :--- | :---- | ---: | -----: | --: | --: | -----: |
+| :-------- | --- | :---- | ---: | -----: | --: | --: | -----: |
 | Stephen Harper | 6 PC + 3 Con | Cons | MP | Leader | 2 | */4 | Prairies
 | Rona Ambrose | 5 PC + 1 Con | Cons | MP | Leader | 3 | 3 | Prairies
 | Peter Mckay | 4 PC + 3 Con | Cons | MP | Leader | 3 | 3 | Maritimes
