@@ -189,3 +189,5 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Failed Coalition | 4 | Ntrl| Tac | - | - | - | - |
 | An Act Amending an Act | 4 | Ntrl | Bill | - | - | - | - |
 | Budget Act | 4 | Nrtl | Bill | - | - | - | - |
+| Omnibus Bill  | 5 | Nrtl | Bill | - | - | - | - |
+| Anti-Terroris | 4 | Nrtl | Bill | - | - | - | - |
