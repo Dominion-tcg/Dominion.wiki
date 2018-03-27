@@ -74,3 +74,23 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Daniel Turp | 3 PC + 2 Bloc | Bloc | MP | Cabinet | 2 | 2 | Québec |
 | Luc Thérieault | 2 Bloc | Bloc | MP | Député | 1 | 2 | Québec |
 | Marilène Gill | 2 Bloc | Bloc | MP | Député | 1 | 2 | Québec |
+| Elizabeth May | 5 PC + 3 Green | Greens | MP | Leader | 3 | 3 | BC |
+| Bruce Hyer | 4 PC + 1 Green | Greens | MP | Cabinet | 2 | 2 | Ontario |
+| Inky Mark | 3 PC | Greens | MP | MP | 2 | 1 | Prairies |
+| The Mighty Redwood | 6 Green | Greens | MP | Sequoia Sempervirens | 0 | 5 | BC |
+| Mike Duffy | 3 PC | - | - | Apt | - | - | ??? |
+| Hugh Segal | 4 PC | - | - | Apt | - | - | Ontario |
+| Mark Carney | 2 PC | - | - | Apt | - | - | Prairies |
+| Jacques Demers | 3 PC | - | - | Apt | - | - | Québec |
+| Nick Sibbeston | 3 PC | - | - | Apt | - | - | Territories |
+| Terry Mercer | 3 PC | - | - | Apt | - | - | Maritimes |
+| Marjory Lebreton | 4 PC | - | - | Apt | - | - | Ontario |
+| Kevin Vickers | 3 PC | - | - | Apt | - | - | Maritimes |
+| The Ceremonial Mace | - | - | - | Token | - | - | - |
+| David MacNaughton | 3 PC | - | - | Apt | - | - | Ontario |
+| Justice Marc Nadon | 3 PC | - | - | Apt | - | - | Québec? |
+| Mark O'Neill | 3 PC | - | - | Apt | - | - | Ontario |
+| Justice Murray Sinclair | 3 PC | - | - | Apt | - | - | Prairies |
+| Justice Frank Iacobucci | 5 PC | - | - | Apt | - | - | BC |
+| Donald Oliver | 3 PC | - | - | Apt | - | - | Maritimes |
+| Attack Ad - Just Visiting | 1 PC + 1 Con | Cons | Campaign | - | - | - | - |
