@@ -77,7 +77,7 @@ Bellow you will find a list of all the cards in Dominion: Phase 1
 | Elizabeth May | 5 + 3 Green | Greens | MP | Leader | 3 | 3 | BC |
 | Bruce Hyer | 4 + 1 Green | Greens | MP | Cabinet | 2 | 2 | Ontario |
 | Inky Mark | 3 PC | Greens | MP | MP | 2 | 1 | Prairies |
-| The Mighty Redwood | 6 Green | Greens | MP | Sequoia Sempervirens | 0 | 5 | BC |
+| The Mighty Redwood | 6 Green | Greens | MP | Tree | 0 | 5 | BC |
 | Mike Duffy | 3 PC | - | - | Apt | - | - | ??? |
 | Hugh Segal | 4 PC | - | - | Apt | - | - | Ontario |
 | Mark Carney | 2 PC | - | - | Apt | - | - | Prairies |
