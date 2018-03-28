@@ -6,8 +6,14 @@ Dominion will come with a number of pre-made Decks so that you can try the game 
 ## Wrath of the Maritimes
 ### WotM Card List
 
-Wrath of the Maritimes is a deck where the Grits 
+Wrath of the Maritimes is a deck where the Grits and the PCs try to take control of elections by bringing out their MPs and Leaders from the Deck.
 
 ## Western Alienation
+### WA Card List
+
+With Western Alienation you can take control of the play with your Campaign Cards.
 
 ## Québexode/Québexit
+### Québexode liste de carte
+
+Avec le Jeu de Québexode, les Dips se join avec le Bloc pour être une vrait bête pour celui qui forme le governement de Sa Majesté.
