@@ -1,4 +1,7 @@
 # The what and how of the Parties.
+Each Party has its own play style and underlying strategy. Some excel in taking advantage of regions, appointments, and Opposition status, others emphasise their Leaders or use their Tactical genius to win elections. Bellow you will find brief overviews of each Party.
+
+
 ## Cons
 The Cons are the tactical powerhouses of Dominion. They excel when they form Her Majesty's Government and have the potential to win games in one fell swoop using their specialised Tactic and Bill cards. While the cons are weak as far as Charisma is concerned, they offset this weakness by having Tactic cards that bolster their MPs charisma stats and add to their Net Charisma score.
 
