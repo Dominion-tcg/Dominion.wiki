@@ -5,7 +5,7 @@
 ### 3. Play cards
 ### 4. Resolve Effects
 ### 5. End turn.
-### Loyal Opposition, Turn 2
+## Loyal Opposition, Turn 2
 ### 1. Draw a card
 ### 2. Political Capital
 ### 3. Play cards
