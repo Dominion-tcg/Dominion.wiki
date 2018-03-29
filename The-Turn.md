@@ -4,12 +4,13 @@
 ### 2. Political Capital
 ### 3. Play cards
 ### 4. Resolve Effects
-### 5. End turn.
+**5. Play Bills**
+### 6. End turn.
 ## Loyal Opposition, Turn 2
 ### 1. Draw a card
 ### 2. Political Capital
 ### 3. Play cards
-### **Private Member's Bill**
+**Private Member's Bill**
 ### 4. Resolve Effects
 ### 5. End turn.
 ## Government is elected. Government, Turn 3
@@ -17,12 +18,13 @@
 ### 2. Political Capital
 ### 3. Play cards
 ### 4. Resolve Effects
-### **5. Play Bills**
+**5. Play Bills**
 ### 5. End turn.
 ## Loyal Opposition, Turn 4
 ### 1. Draw a card
 ### 2. Political Capital
 ### 3. Play cards
+**Private Member's Bill**
 ### 4. Resolve Effects
 ### 5. End turn.
 # **End of ROUND 1**
