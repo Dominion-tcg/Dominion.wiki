@@ -1,6 +1,14 @@
 Bellow you will find a list of all the cards in Dominion: Phase 1. Please see the followings links for party, type, and region specific cards.
 
 ### Party
+* Grits
+* Cons
+* Dips
+* PCs
+* Reform
+* Bloc
+* Greens
+
 ### Card Types
 * MPs and Appointments
 * Campaign
