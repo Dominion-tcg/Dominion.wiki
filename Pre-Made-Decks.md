@@ -21,5 +21,7 @@ Avec le Jeu de Québexode, les Dips se join avec le Bloc pour être une vrait b�
 ## Populism vs Elitism
 ### Card List
 
+In these exciting duel decks unlikely partnerships are made as rival Parties join forces against an opposing political culture in our contemporary political landscape. The Dips join the Reform in a fast flying deck ready to bring the heat against the forces of stability and of Canada's vertical mosaic where the Grits join the Cons to help preserve the status quo.
+
 ## Patriots vs Strength in Diversity
 ### Card List
