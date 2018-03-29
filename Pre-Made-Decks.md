@@ -17,3 +17,9 @@ With Western Alienation you can take control of the play with your Campaign Card
 ### Québexode liste de carte
 
 Avec le Jeu de Québexode, les Dips se join avec le Bloc pour être une vrait bête pour celui qui forme le governement de Sa Majesté.
+
+## Populism vs Elitism
+### Card List
+
+## Patriots vs Strength in Diversity
+### Card List
