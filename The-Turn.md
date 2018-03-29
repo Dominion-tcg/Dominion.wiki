@@ -26,5 +26,6 @@
 ### 4. Resolve Effects
 ### 5. End turn.
 # **End of ROUND 1**
-Any effects that occur at the end of the round occur at the end of Turn 4.
+Any effects that occur at the end of the round occur at the end of Turn 4 before it is determined that the Bill has been passed.
+
 Here we determine if the Bill passes or not with a Tactic check.
